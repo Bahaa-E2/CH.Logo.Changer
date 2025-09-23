@@ -1,5 +1,5 @@
 echo '======================================================'
-echo '           Plugin BY- BAHAA LINUXCODE\n               '
+echo '           Plugin BY- BAHAA LINUXCODE \n               '
 echo '                Channel Logo CHanger V1.2             '
 echo '======================================================'
 sleep 2
