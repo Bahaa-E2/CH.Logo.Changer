@@ -18,7 +18,7 @@ rm -r /tmp/CHLogoChanger
 echo '*******************************************************'
 echo '           SCript BY- BAHAA LINUXCODE\n                '
 echo '                      Plugin                           '
-echo '              Channel Logo CHanger V1.2                ' 
+echo '              Channel Logo CHanger V1.3                ' 
 echo '*******************************************************'
 echo '                 Finished & Restart                    '
 echo '*******************************************************'
