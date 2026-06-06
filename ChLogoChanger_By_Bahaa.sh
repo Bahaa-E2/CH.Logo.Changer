@@ -1,6 +1,6 @@
 echo '======================================================'
 echo '           Plugin BY- BAHAA LINUXCODE \n               '
-echo '                Channel Logo CHanger V1.2             '
+echo '                Channel Logo CHanger V1.3             '
 echo '======================================================'
 sleep 2
 wget --no-check-certificate "https://raw.githubusercontent.com/Bahaa-E2/CH.Logo.Changer/main/CHLogoChanger.tar.gz" -O /tmp/CHLogoChanger.tar.gz
