@@ -6,7 +6,7 @@ sleep 2
 wget --no-check-certificate "https://raw.githubusercontent.com/Bahaa-E2/CH.Logo.Changer/main/CHLogoChanger.tar.gz" -O /tmp/CHLogoChanger.tar.gz
 tar -xf /tmp/CHLogoChanger.tar.gz -C /tmp
 CHECK='/tmp/check';uname -m > "$CHECK";python -c"import platform; print(platform.python_version())" -m >> "$CHECK"
-if grep -qs -i 'mips' "$CHECK"; then ARCHH=$"_MIPS_" ; elif grep -qs -i 'armv7l' "$CHECK"; then ARCHH=$"_arm_";  elif grep -qs -i 'aarch64' "$CHECK"; then ARCHH=$"_ARCH64_"; fi
+if grep -qs -i 'mips' "$CHECK"; then ARCHH=$"_MIPS_" ; elif grep -qs -i 'armv7l' "$CHECK"; then ARCHH=$"_arm_";  elif grep -qs -i 'aarch64' "$CHECK"; then ARCHH=$"_aarch64_"; fi
 if grep -qs -i '2.7' "$CHECK"; then PY=$"2.7.so"  ; elif grep -qs -i '3.9' "$CHECK"; then PY=$"3.9.so" ; elif grep -qs -i '3.12' "$CHECK"; then PY=$"3.12.so" ; elif grep -qs -i '3.13' "$CHECK"; then PY=$"3.13.so" ; elif grep -qs -i '3.14' "$CHECK"; then PY=$"3.14.so" ; fi
 cp -r /tmp/CHLogoChanger/Files/"start"$ARCHH$PY /tmp/CHLogoChanger;
 mv /tmp/CHLogoChanger/"start"$ARCHH$PY /tmp/CHLogoChanger/"start.so"
